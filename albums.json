@@ -1,0 +1,86 @@
+{
+    "paramore": {
+        "title": "Paramore",
+        "artist": "Paramore",
+        "year": "April 9th, 2013",
+        "art": "https://ia801508.us.archive.org/8/items/mbid-96096260-8654-4e84-85e9-0f4762bd0922/mbid-96096260-8654-4e84-85e9-0f4762bd0922-34099651304_thumb500.jpg",
+        "tracks": [
+            "Fast In My Car", "Now", "Grow Up", "Daydreaming", "Interlude: Moving On", "Ain't It Fun",
+            "Part II", "Last Hope", "Still Into You", "Anklebiters", "Interlude: Holiday", "Proof", "Hate To See Your Heart Break",
+            "(One Of Those) Crazy Girls", "Interlude: I'm Not Angry Anymore", "Be Alone", "Future"
+        ]
+    },
+    "plastic_cough": {
+        "title": "Plastic Cough",
+        "artist": "Great Grandpa",
+        "year": "July 7th, 2017",
+        "art": "https://ia601802.us.archive.org/23/items/mbid-1a8577fa-07bb-4810-a715-a28d7e85f4ec/mbid-1a8577fa-07bb-4810-a715-a28d7e85f4ec-33337079897_thumb500.jpg",
+        "tracks": [
+            "Teen Challenge", "Favorite Show", "NO", "Fade", "All Things Must Behave / Eternal Friend",
+            "Expert Eraser", "Faithful", "Pardon My Speech", "Grounded", "28 J's L8R"
+        ]
+    },
+    "american_idiot": {
+        "title": "American Idiot",
+        "artist": "Green Day",
+        "year": "September 21st, 2004",
+        "art": "https://ia601307.us.archive.org/29/items/mbid-dd7cbde9-bffc-467f-8a39-bda4ea2d0633/mbid-dd7cbde9-bffc-467f-8a39-bda4ea2d0633-4783139448_thumb500.jpg",
+        "tracks": [
+            "American Idiot", 
+            "Jesus of Suburbia: I. Jesus of Suburbia / II. City of the Damned / III. I Don't Care / IV. Dearly Beloved / V. Tales of Another Broken Home",
+            "Holiday", "Boulevard of Broken Dreams", "Are We the Waiting", "St. Jimmy",
+            "Give Me Novacaine", "She's a Rebel", "Extraordinary Girl", "Letterbomb", "Wake Me Up When September Ends",
+            "Homecoming: I. The Death of St. Jimmy / II. East 12th St. / III. Nobody Likes You / IV. Rock and Roll Girlfriend / V. We're Coming Home Again",
+            "Whatsername"
+        ]
+    },
+    "teenage_dixie": {
+        "title": "Teenage Dixie",
+        "artist": "Muscadine Bloodline",
+        "year": "February 24th, 2024",
+        "art": "https://ia800808.us.archive.org/33/items/mbid-785864cc-a95b-4f3c-a0ee-9899c8bcd25c/mbid-785864cc-a95b-4f3c-a0ee-9899c8bcd25c-34975250566_thumb500.jpg",
+        "tracks": [
+            "Teenage Dixie", "Pocketful of 90's Country", "Made Her That Way", "Me on You", "Inconvenience Store", "Evinrudin'",
+            "Cryin' in a GMC", "W.T. vs. the Devil (Monologue)", "Devil Died in Dixie", "Life Itself", "Good to Drive", "Named After Natives",
+            "Old Man Gillich", "Azalea Blooms", "Knife to a Gunfight", "Shootout in Saraland"
+        ]
+    },
+    "know_it_all": {
+        "title": "Know-It-All",
+        "artist": "Alessia Cara",
+        "year": "November 13th, 2015",
+        "art": "https://ia800809.us.archive.org/15/items/mbid-1218e6cb-ac9d-419d-9ecf-30e9b5ff6946/mbid-1218e6cb-ac9d-419d-9ecf-30e9b5ff6946-12267699731_thumb500.jpg",
+        "tracks": [
+            "Seventeen", "Here", "Outlaws", "I'm Yours", "Four Pink Walls", "Wild Things", "Stone", "Overdose", "Stars", "Scars to Your Beautiful"
+        ]
+    },
+    "the_coastal_plain": {
+        "title": "The Coastal Plain",
+        "artist": "Muscadine Bloodline",
+        "year": "August 16th, 2024",
+        "art": "https://ia801703.us.archive.org/9/items/mbid-4606055b-6ec6-4916-8022-fea8e439ac23/mbid-4606055b-6ec6-4916-8022-fea8e439ac23-39314876788_thumb500.jpg",
+        "tracks": [
+            "Two Tattered Tulips", "Daffodils", "Earle Byrd From Mexia", "One Man War", "Pay Me No Mind", "Tickets to Turnpike", "Airport & McGregor",
+            "High on the Ridge", "Rattlesnake Ridge", "10-90", "Mary Riley", "Weyerhaeuser Land", "Low Hangin' Fruit", "Good in This World"
+        ]
+    },
+    "half_life": {
+        "title": "Half Life",
+        "artist": "Wyatt Flores",
+        "year": "May 19th, 2024",
+        "art": "https://ia800304.us.archive.org/32/items/mbid-8962a66f-9c90-475d-b748-23033e753629/mbid-8962a66f-9c90-475d-b748-23033e753629-38654770134_thumb500.jpg",
+        "tracks": [
+            "Running Out of Time", "Half Life", "Wish I Could Stay", "Milwaukee", "If I Don't See You Again", "I Believe In God", "How To Save a Life", "Devil"
+        ]
+    },
+    "brand_new_eyes": {
+        "title": "Brand New Eyes",
+        "artist": "Paramore",
+        "year": "September 29th, 2009",
+        "art": "https://ia600801.us.archive.org/19/items/mbid-2319064e-b905-45d6-8dbb-035c739d18a3/mbid-2319064e-b905-45d6-8dbb-035c739d18a3-34612516967_thumb500.jpg",
+        "tracks": [
+            "Careful", "Ignorance", "Playing God", "Brick by Boring Brick", "Turn It Off", "The Only Exception", "Feeling Sorry", "Looking Up",
+            "Where the Lines Overlap", "Misguided Ghosts", "All I Wanted"
+        ]
+    }
+}
